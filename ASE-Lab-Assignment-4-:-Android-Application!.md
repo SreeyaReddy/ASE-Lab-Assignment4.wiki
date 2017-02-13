@@ -1,4 +1,4 @@
-                                           **  LAB ASSIGNMENT 4**
+**# LAB ASSIGNMENT 4**
 
 ##  Objective:
 
