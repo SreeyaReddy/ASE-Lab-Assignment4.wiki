@@ -30,3 +30,9 @@ This page contains two text fields to enter username and password, on clicking o
 
 ![](https://raw.githubusercontent.com/SreeyaReddy/ASE-Lab-Assignment4/master/Documentation/Login2.PNG)
 
+Signup Page:
+
+In this page user enter's his credentials inorder to register into the application.
+
+![](https://raw.githubusercontent.com/SreeyaReddy/ASE-Lab-Assignment4/master/Documentation/signup.PNG)
+
