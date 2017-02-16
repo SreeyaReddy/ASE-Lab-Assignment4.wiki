@@ -22,7 +22,7 @@ Registration Wireframe:
 
 This Android Application is about Text-to-Speech conversion.
 
-Login Page:
+### Login Page:
 
 This page contains two text fields to enter username and password, on clicking on sign in button it will check the credentials. Enter the username as admin and password as admin if the credentials are valid then it will direct to the text to speech conversion page else it goes to the Signup page.
 
@@ -30,15 +30,15 @@ This page contains two text fields to enter username and password, on clicking o
 
 ![](https://raw.githubusercontent.com/SreeyaReddy/ASE-Lab-Assignment4/master/Documentation/Login2.PNG)
 
-Signup Page:
+### Signup Page:
 
 In this page user enter's his credentials inorder to register into the application.
 
 ![](https://raw.githubusercontent.com/SreeyaReddy/ASE-Lab-Assignment4/master/Documentation/signup.PNG)
 
-Main Page:
+### Main Page:
 
-Text to Speech Conversion Page
+**Text to Speech Conversion Page**
 
 This page contains a text filed to enter the text, then this text is taken and converted to speech.
 
