@@ -6,7 +6,8 @@ The main aim of this tutorial is to develop Android Application using Android St
 
 ### API/Software Used:
 
-Android Studio, Java, Clarifai API 
+Android Studio, Java, Text-to-Speech API 
 
 ### App Description:
+
 
