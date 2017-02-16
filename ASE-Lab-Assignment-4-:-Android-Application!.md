@@ -36,3 +36,11 @@ In this page user enter's his credentials inorder to register into the applicati
 
 ![](https://raw.githubusercontent.com/SreeyaReddy/ASE-Lab-Assignment4/master/Documentation/signup.PNG)
 
+Main Page:
+
+Text to Speech Conversion Page
+
+This page contains a text filed to enter the text, then this text is taken and converted to speech.
+
+![](https://raw.githubusercontent.com/SreeyaReddy/ASE-Lab-Assignment4/master/Documentation/main1.PNG)
+
