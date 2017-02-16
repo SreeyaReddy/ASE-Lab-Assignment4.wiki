@@ -14,6 +14,17 @@ Login Wireframe:
 
 ![](https://raw.githubusercontent.com/SreeyaReddy/ASE-Lab-Assignment4/master/Documentation/1w.PNG)
 
+Registration Wireframe:
+
+![](https://raw.githubusercontent.com/SreeyaReddy/ASE-Lab-Assignment4/master/Documentation/2w.PNG)
+
 ### App Description:
 
+This Android Application is about Text-to-Speech conversion.
+
+Login Page:
+
+This page contains two text fields to enter username and password, on clicking on sign in button it will check the credentials. Enter the username as admin and password as admin if the credentials are valid then it will direct to the text to speech conversion page else it goes to the Signup page.
+
+![](https://raw.githubusercontent.com/SreeyaReddy/ASE-Lab-Assignment4/master/Documentation/Login1.PNG)
 
